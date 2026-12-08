@@ -1,0 +1,2 @@
+## Grohubz Growth Engine
+For any SEO, GEO, AEO, GSC, content, internal-linking, schema, free-tool-conversion, ManyChat-alternative, or technical-SEO task on this project, first read `<path-to>/grohubz-growth-engine/SKILL.md` and follow it (startup protocol, mode router, safety rules, memory logging). Never commit or push without explicit approval. Improve existing pages; do not create new pages without approval.

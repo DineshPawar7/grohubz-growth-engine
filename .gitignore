@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+*.pyc
+# memory/gsc-history/   # uncomment if the repo might become public
